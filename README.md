@@ -1,6 +1,8 @@
 # Noodle pot insert
 
-A 3D-printable plant pot insert for a ceramic takeout-box planter ("Noodle Bar"). The ceramic has no drain hole and its opening is narrower than its inside, so a normal pot doesn't fit.
+A 3D-printable plant pot insert for the [Fluid Market "Plant pot / Ramen vase"](https://fluidmarket.fr/en/products/cache-pot-vase-ramen), a ceramic takeout-box planter. The ceramic has no drain hole and its opening is narrower than its inside, so a normal pot doesn't fit.
+
+The dimensions here come from measuring one pot by hand, not from the product listing, so print `fit-test-ring.stl` first.
 
 ![preview](preview.png)
 
