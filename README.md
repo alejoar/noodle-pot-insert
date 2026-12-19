@@ -6,7 +6,7 @@ The dimensions here come from measuring one pot by hand, not from the product li
 
 <img src="photo.jpg" alt="The printed pot sitting in the ceramic, with shoelace loops for lifting" width="420">
 
-The printed pot in place, with shoelace loops for lifting it out. A render with the ceramic cut-away model:
+The printed pot in place, with shoelace loops for lifting it out. A render of the model, with a cord loop and a wire handle:
 
 ![preview](preview.png)
 
