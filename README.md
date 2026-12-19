@@ -4,6 +4,10 @@ A 3D-printable plant pot insert for the [Fluid Market "Plant pot / Ramen vase"](
 
 The dimensions here come from measuring one pot by hand, not from the product listing, so print `fit-test-ring.stl` first.
 
+<img src="photo.jpg" alt="The printed pot sitting in the ceramic, with shoelace loops for lifting" width="420">
+
+The printed pot in place, with shoelace loops for lifting it out. A render with the ceramic cut-away model:
+
 ![preview](preview.png)
 
 ## Parts
