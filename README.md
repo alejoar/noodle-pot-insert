@@ -25,6 +25,7 @@ A render of the model, with a cord loop and a wire handle:
 - `pot.stl`: square tapered pot, 97 mm at the rim, 78 mm at the base, 92 mm tall. Drain holes in the floor, and three 4 mm holes near the rim on two opposite walls for lifting (outer pair for a cord or shoelace loop, centre for a wire handle).
 - `riser.stl`: 15 mm frame that sits on the ceramic floor under the pot, leaving a space for drained water.
 - `fit-test-ring.stl`: the top 5 mm of the pot, to check it passes the ceramic opening before printing the whole thing.
+- `noodle-pot-insert.3mf`: Bambu Studio project with print settings for the A1 mini, one plate each for the pot, riser and fit-test ring.
 - `ceramic.stl`, `assembly.stl`: stand-in model of the ceramic for viewing only. The body uses measurements; the flaps, outside height and base are estimated from photos.
 
 ## Printing
@@ -40,3 +41,7 @@ uv run build.py
 ```
 
 This rewrites the STLs, `section.png` (a cross-section fit check) and `preview.png`.
+
+## License
+
+[CC BY 4.0](LICENSE): use, remix and share it, including commercially, as long as you credit the original.
